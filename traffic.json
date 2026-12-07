@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T11:50:32Z",
+  "updated_at": "2026-12-07T13:17:46Z",
   "since": "2026-07-18",
-  "clones_total": 45438,
-  "clones_uniques_sum": 8736,
-  "views_total": 15691,
-  "views_uniques_sum": 5946,
+  "clones_total": 45561,
+  "clones_uniques_sum": 8798,
+  "views_total": 15716,
+  "views_uniques_sum": 5961,
   "hf_downloads_all_time": 41685,
-  "modelscope_downloads": 51267,
-  "dataset_downloads_total": 92952,
+  "modelscope_downloads": 51319,
+  "dataset_downloads_total": 93004,
   "clones": {
     "2026-07-18": {
       "count": 102,
@@ -572,6 +572,10 @@
     "2026-12-05": {
       "count": 557,
       "uniques": 118
+    },
+    "2026-12-06": {
+      "count": 123,
+      "uniques": 62
     }
   },
   "views": {
@@ -1138,6 +1142,10 @@
     "2026-12-05": {
       "count": 22,
       "uniques": 20
+    },
+    "2026-12-06": {
+      "count": 25,
+      "uniques": 15
     }
   }
 }
