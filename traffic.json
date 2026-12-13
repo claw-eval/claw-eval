@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T18:06:15Z",
+  "updated_at": "2026-12-13T17:34:57Z",
   "since": "2026-07-18",
   "clones_total": 47492,
   "clones_uniques_sum": 9280,
   "views_total": 15923,
   "views_uniques_sum": 6098,
-  "hf_downloads_all_time": 43420,
-  "modelscope_downloads": 51649,
-  "dataset_downloads_total": 95069,
+  "hf_downloads_all_time": 43753,
+  "modelscope_downloads": 51813,
+  "dataset_downloads_total": 95566,
   "clones": {
     "2026-07-18": {
       "count": 102,
