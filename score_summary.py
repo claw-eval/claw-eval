@@ -196,7 +196,7 @@ def analyze_model(model_name: str, trace_dir: Path, task_filter=None) -> dict:
                 reason = _extract_err_reason(f)
                 task_errors[task_id].append((f.name, reason))
 
-    # Per-task metrics — pad missing trials with 0 so every task has EXPECTED_TRIALS scores
+    # Pad missing trials with 0, but include all graded trials when there are extras.
     all_task_ids = sorted(set(task_scores.keys()) | set(task_errors.keys()))
     if task_filter:
         all_task_ids = [tid for tid in all_task_ids if task_filter(tid)]
@@ -206,7 +206,7 @@ def analyze_model(model_name: str, trace_dir: Path, task_filter=None) -> dict:
         n_graded = len(raw_scores)
         # Pad with 0.0 for missing/errored trials up to EXPECTED_TRIALS
         scores = raw_scores + [0.0] * max(0, EXPECTED_TRIALS - n_graded)
-        avg = sum(scores) / EXPECTED_TRIALS
+        avg = sum(scores) / len(scores)
         avg_pass = avg >= PASS_THRESHOLD
         any_pass = any(s >= PASS_THRESHOLD for s in scores)
         all_pass = all(s >= PASS_THRESHOLD for s in scores)
